@@ -91,7 +91,7 @@ Story Machine orchestrates; it does not generate media by itself. Before your fi
 
 ## Features
 
-![G-Labs Story Machine](docs/media/en/images.webp)
+![G-Labs Story Machine](docs/media/en/cover.webp)
 
 - **Four ways to start** - **write a script from a topic** (the AI suggests ideas, an angle and a logline, then writes the script, which you then turn into a video), your own **script** (split into sentences and voiced), a **subtitle** `.srt` file (its timings drive every scene, no voice generated), or a **storyboard** - a dialogue screenplay with a consistent cast via reference images.
 - **Two run modes** - **High quality** (through scene images) and **Fast** (straight text → video, no image step; faster and cheaper).
@@ -134,7 +134,7 @@ The LLM breaks the story into scenes, each with its own duration and prompt; ima
 
 ### 🧑‍🎨 Components &amp; outfits
 
-![Components](docs/media/en/cast.webp)
+![Components](docs/media/en/outfits.webp)
 
 Before drawing scenes, the app lists the characters, locations and props from the analysis, writes a description and draws a reference image for each (or upload your own). Every scene automatically carries the images of what appears in it. Turn on **Outfits by scene** and main characters change clothes as the story moves on - each outfit is drawn by editing the character's own image, only the clothes change.
 

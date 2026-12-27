@@ -91,7 +91,7 @@ Story Machine là bộ điều phối, không tự tạo ảnh/video/giọng. Tr
 
 ## Tính năng
 
-![G-Labs Story Machine](docs/media/vi/images.webp)
+![G-Labs Story Machine](docs/media/vi/cover.webp)
 
 - **Bốn cách bắt đầu** - **viết kịch bản từ chủ đề** (AI gợi ý ý tưởng, góc khai thác, logline rồi viết kịch bản, xong chuyển sang làm video), từ **kịch bản** của bạn (tự chia câu và đọc thành giọng), từ **phụ đề** `.srt` (mốc thời gian của file quyết định từng cảnh, không cần tạo giọng), hoặc từ **storyboard** - kịch bản thoại, nhân vật nhất quán bằng ảnh tham chiếu.
 - **Hai chế độ chạy** - **Chất lượng cao** (qua ảnh từng cảnh) và **Tạo nhanh** (thẳng chữ → video, bỏ bước ảnh; nhanh, tiết kiệm).
@@ -134,7 +134,7 @@ LLM chia câu chuyện thành cảnh, mỗi cảnh có thời lượng và promp
 
 ### 🧑‍🎨 Thành phần &amp; trang phục
 
-![Thành phần](docs/media/vi/cast.webp)
+![Thành phần](docs/media/vi/outfits.webp)
 
 Trước khi vẽ cảnh, app lập danh sách nhân vật, bối cảnh, đạo cụ từ kết quả Phân tích, tự viết mô tả và vẽ ảnh tham chiếu cho từng thứ (bạn cũng có thể tải ảnh của mình lên). Mỗi cảnh tự gửi kèm ảnh của những gì xuất hiện trong cảnh. Bật **Trang phục theo cảnh** để nhân vật chính đổi bộ đồ theo diễn biến - mỗi bộ được vẽ sửa từ ảnh gốc của nhân vật, chỉ đổi quần áo.
 
