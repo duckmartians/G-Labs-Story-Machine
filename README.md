@@ -1,6 +1,6 @@
-<h1 align="center">G-Labs Story Machine</h1>
+<h1 align="center">G-Labs Story Machine: AI documentary-style video maker</h1>
 
-<p align="center"><b>A desktop app that turns a topic, a script or a subtitle file into a documentary-style video: the AI writes and plans, G-Labs Studio makes the images and video, and you review every step before the final render.</b></p>
+<p align="center"><b>Turn a topic, a script or a subtitle file into a documentary-style video - one page per step, so you review and fix things by hand before moving on.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -8,16 +8,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-mac-arm64.dmg"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-mac-intel.dmg"><img alt="Download for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-setup.exe"><img alt="G-Labs Story Machine: Download Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-mac-arm64.dmg"><img alt="G-Labs Story Machine: Download Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest/download/G-Labs-Story-Machine-mac-intel.dmg"><img alt="G-Labs Story Machine: Download Mac Intel" src="https://img.shields.io/badge/Download-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/story-machine/"><img alt="Website" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/story-machine/"><img alt="G-Labs Story Machine - AI documentary-style video maker" src="docs/media/en/cover.webp" width="860"></a></p>
+
+AI app for story and documentary videos: writes narration, plans scenes, makes images and video via G-Labs Studio, adds voice, music and SEO, renders MP4 or exports to CapCut.
+
+**Full guide, screenshots and videos: [duckspace.net/en/story-machine](https://duckspace.net/en/story-machine/)**
 
 ---
 
-## Install
+## Get started
 
-### Step 1 - Pick the right build for your machine
+### Download
 
 Download the latest build from **[Releases](https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest)**, then choose the file that matches your machine:
 
@@ -33,7 +40,7 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 > The **Intel** build still runs on an Apple-chip Mac (through Rosetta, slower), but the **arm64** build will **not open** on an Intel Mac - so pick the right one.
 
-### Step 2 - Install
+### Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
@@ -60,15 +67,6 @@ Download the latest build from **[Releases](https://github.com/duckmartians/G-La
 
 FFmpeg is bundled in both builds - nothing extra to install.
 
-### Step 3 - Sign in (included with the G-Labs MAX plan)
-
-**Story Machine is not sold on its own.** It opens for **your account on an active G-Labs Studio MAX plan**: sign in with Google using that account, and the license server checks your plan every time. A MAX plan bought through G-Labs Studio, Auto Flow or Auto Vibes counts too, since it includes G-Labs Studio Max. If the account isn't on MAX, the app shows **"MAX plan required"** - renew or upgrade, then press **Try again**.
-
-- Every mode, style and feature is open to an account on an active MAX plan.
-- The app needs the internet to sign in and receive its prompt set, and must re-check your plan at least every **72 hours**. When the plan expires the app locks; your projects stay on your computer.
-
-The app **updates itself**: it checks GitHub Releases and downloads the new version from inside the app - on Windows it runs the new installer, on macOS it opens the new `.dmg` for you to drag into Applications.
-
 ### What else you need
 
 Story Machine orchestrates; it does not generate media by itself. Before your first project, have:
@@ -77,82 +75,74 @@ Story Machine orchestrates; it does not generate media by itself. Before your fi
 - **[G-Labs Studio](https://github.com/duckmartians/G-Labs-Studio)** running with its Webhook API - for images and video. Use **5.0.7 or later** for the full, always up-to-date model list (older versions still work with the list built into the app).
 - **G-Labs Voiceover** or **G-Labs Voice Studio** - for narration (not needed when you start from an `.srt` file, or if you import your own voiceover).
 
----
+### First steps
 
-## First run
+1. **Sign in &amp; connect your tools** - Sign in with Google using the account that has the G-Labs Studio Max plan. In Settings, pick an LLM provider, then paste the webhook address and key for G-Labs Studio (images, video) and for Voiceover or Voice Studio (narration).
+2. **Set the brief** - Enter a topic and the AI suggests ideas then writes the script, or paste your own script, or load an `.srt` file. Choose the aspect ratio, length, output language, tone and image style.
+3. **Review each page, then render** - Voice → Analysis → Components → Images → Videos → SEO → Render. On every page you can edit, regenerate or drop in your own files before moving to the next step - or turn on auto-run and let the app go through every step.
 
-1. **Open the app and sign in with Google** using your G-Labs MAX account.
-2. **Open Settings** (left rail) and connect your tools: choose the LLM provider, then paste the webhook address + API key of G-Labs Studio (images/video) and of Voiceover or Voice Studio (voice).
-3. **Set the brief on the Setup page**: choose how to start (topic, script, subtitles or storyboard), then aspect ratio, length, output language, tone and image style.
-4. **Walk through the pages** - for a script: Voice → Analysis → Components → Images → Videos → SEO → Render. On each page you edit, regenerate or drop in your own files before moving on; or turn on **auto-run** and let the app go through every step.
-5. **Render** the finished MP4 (video or slideshow), or **Export to CapCut** to finish by hand.
+[Watch the video tutorial](https://www.youtube.com/watch?v=EZgy1XUfsmM)
 
 ---
 
 ## Features
 
-![G-Labs Story Machine](docs/media/en/cover.webp)
+Taken from a real project, "Mai's Chili Garden".
 
-- **Four ways to start** - **write a script from a topic** (the AI suggests ideas, an angle and a logline, then writes the script, which you then turn into a video), your own **script** (split into sentences and voiced), a **subtitle** `.srt` file (its timings drive every scene, no voice generated), or a **storyboard** - a dialogue screenplay with a consistent cast via reference images.
-- **Two run modes** - **High quality** (through scene images) and **Fast** (straight text → video, no image step; faster and cheaper).
-- **One page per step** - every step of the pipeline is its own page where you review, edit, regenerate or upload your own image/clip before going on. Or turn on **auto-run** from start to finish.
-- **A consistent cast** - the **Components** page draws reference images for characters, locations and props; every scene automatically sends the right images for what appears in it, even when several characters have similar names.
-- **Outfits by scene** - the AI gives characters a different outfit when the story calls for it (a new day, rain, work, a festival...) and draws each outfit by editing the character's own image, so the face stays the same.
-- **Two ways to picture the story** - with recurring characters, or people-free illustrative b-roll (objects, places, light).
-- **61 sample image styles** - from documentary photography, 3D animation and watercolour to 11 stick-figure looks (historical cartoon, survival thriller, amber noir, prehistoric...); or describe your own and save it for later.
-- **Every model of G-Labs Studio** - images and video from Google Flow, Google Pics / Vids, Grok, Meta AI, GPT Image and Dreamina (pick each Dreamina model). The list follows G-Labs Studio by itself, and when Google retires a model the app switches to its replacement.
-- **Translate & copy-edit** - translate or polish a script/subtitle with the LLM before production, with an original ↔ translation toggle.
-- **Voiceover, music & render room** - timeline, music ducking under the voice, fade in/out, video-to-voice fitting (freeze last frame, loop or slow down), burned-in subtitles; render a video or a pan/zoom slideshow, or export a CapCut draft.
-- **SEO** - title, description, tags and thumbnail ideas for YouTube.
-- **Restore points** - go back to an earlier state of a project; restoring first saves a new point, so it can be undone too.
-- **16 interface languages** - English, Tiếng Việt, हिन्दी, Türkçe, Português, 简体中文, اردو, বাংলা, Русский, Español, ไทย, العربية, Deutsch, Bahasa Indonesia, 한국어, Українська.
+### Setup - four ways to start
+
+**Write a script from a topic** (the AI suggests ideas, an angle and a logline, then writes the script), from a **script** (the app splits it into sentences and voices them), from **subtitles** `.srt` (the file’s timings drive every scene, no voice generated) or from a **storyboard** - a dialogue screenplay with a consistent cast via reference images. Two run modes: **High quality** (via reference images) and **Fast** (straight text → video, no image step). Making a video like one you have seen? Drop it into **Pacing from a reference video** (optional): the app measures how long its shots last and plans your scenes to the same rhythm.
+
+<img alt="G-Labs Story Machine: Setup - four ways to start" src="docs/media/en/setup.webp" width="760">
+
+### Scene planning &amp; images
+
+The LLM breaks the story into scenes, each with its own duration and prompt; images are generated through the [G-Labs Studio](https://duckspace.net/en/g-labs-studio/) webhook. Pick from 61 sample image styles (including 11 stick-figure looks: historical cartoon, survival thriller, amber noir, prehistoric...) or describe your own and save it for later; two visual approaches: with characters, or illustration without people. For each scene you can edit the prompt, regenerate or upload your own image.
+
+<img alt="G-Labs Story Machine: Scene planning &amp; images" src="docs/media/en/images.webp" width="760">
+
+### Components &amp; outfits by scene
+
+The **Components** page draws reference images for characters, locations and props; every scene automatically carries the right images for what appears in it, even when several characters have similar names. Turn on **Outfits by scene** and the AI changes clothes as the story moves on (a new day, rain, a festival...), drawing each outfit by editing the character's own image so the face stays the same. Above: the base character, her rain gear, then two scenes, each in the outfit of that scene.
+
+<img alt="G-Labs Story Machine: Components &amp; outfits by scene" src="docs/media/en/outfits.webp" width="760">
+
+### Video for each scene
+
+Turn scene images into clips with G-Labs Studio’s video models, each scene with its own motion prompt. Quick-select all, the first or last few, a random set or every other scene to animate only some of them - the rest still render as stills. Use every image and video model of G-Labs Studio: Google Flow, Google Pics / Vids, Grok, Meta AI, GPT Image and Dreamina (pick each Dreamina model); the list follows G-Labs Studio by itself, and when Google retires a model the app switches to its replacement.
+
+<img alt="G-Labs Story Machine: Video for each scene" src="docs/media/en/videos.webp" width="760">
+
+### Voiceover, music &amp; render
+
+Narration comes from [G-Labs Voiceover](https://duckspace.net/en/voiceover/) (Edge and CapCut voices) or [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/), or import a ready-made voiceover file. The render room has a timeline, music ducking under the voice, fade in/out, video-to-voice fitting (freeze last frame, loop or slow down) and burned-in subtitles; hit **Render Video**, **Render Slideshow** with pan/zoom effects, or **Export to CapCut** to finish by hand.
+
+<img alt="G-Labs Story Machine: Voiceover, music &amp; render" src="docs/media/en/render.webp" width="760">
 
 ---
 
-## Modes &amp; pages
+## Included with the G-Labs Studio Max plan
 
-### 🎬 Setup
+Story Machine is not sold on its own. It only opens for an account on an active **G-Labs Studio Max** plan - the license server checks the plan every time you sign in. You can buy Max inside G-Labs Studio, or buy the Max plan of the Auto Flow / Auto Vibes extensions (which includes G-Labs Studio Max).
 
-![Setup](docs/media/en/setup.webp)
+- Sign in with Google using your own account
+- Max also unlocks the G-Labs Studio MCP &amp; REST API - the channel Story Machine uses for images and video
+- When Max expires the app locks; your projects stay on your computer
 
-Pick how to start - **Write a script from a topic**, **Make a video from a script**, **from subtitles** or **from a storyboard** - and the run mode (**High quality** or **Fast**). Then set aspect ratio, length, output language, tone, narrative approach and image style. Making a video like one you have seen? Drop it into **Pacing from a reference video** (optional): the app measures how long its shots last and plans your scenes to the same rhythm. The pages that follow depend on how you started:
+---
 
-| Start from | Pages |
+## Requirements and details
+
+| | |
 |---|---|
-| Topic | Setup → Idea → Angles → Logline → Write script, then on into the Script flow |
-| Script | Setup → Voice → Analysis → Components → Images → Videos → SEO → Render |
-| Subtitles (`.srt`) | Setup → Analysis → Components → Images → Videos → SEO → Render |
-| Storyboard | Setup → Script → Components → Shot plan → Images → Videos → SEO → Render |
-
-The **Components** page appears when the narrative approach has characters.
-
-### 🖼 Analysis &amp; Images
-
-![Images](docs/media/en/images.webp)
-
-The LLM breaks the story into scenes, each with its own duration and prompt; images are generated through the G-Labs Studio webhook. Per scene you can edit the prompt, regenerate, or upload your own image.
-
-### 🧑‍🎨 Components &amp; outfits
-
-![Components](docs/media/en/outfits.webp)
-
-Before drawing scenes, the app lists the characters, locations and props from the analysis, writes a description and draws a reference image for each (or upload your own). Every scene automatically carries the images of what appears in it. Turn on **Outfits by scene** and main characters change clothes as the story moves on - each outfit is drawn by editing the character's own image, only the clothes change.
-
-### 🎥 Videos
-
-![Videos](docs/media/en/videos.webp)
-
-Turn scene images into clips with G-Labs Studio's video models, each scene with its own motion prompt. Quick-select all, the first/last few, random or every Nth scene to animate only some of them - the rest still render as stills.
-
-### 🎞 Voice, SEO &amp; Render
-
-![Render](docs/media/en/render.webp)
-
-Narration comes from G-Labs Voiceover or Voice Studio, or import a ready-made voiceover file. The **SEO** page suggests a title, description, tags and thumbnail ideas. The **Render** room has a timeline, music ducking, fades, video-to-voice fitting and burned-in subtitles; hit **Render Video**, **Render Slideshow** with pan/zoom effects, or **Export to CapCut**.
-
-### 🧩 Storyboard
-
-Start from a dialogue screenplay: the app extracts characters, locations and props, draws reference images for them (**Components**), breaks the script into shots (**Shot plan**), then generates consistent per-shot images and videos.
+| **Operating system** | Windows 10/11 64-bit · macOS Apple Silicon (macOS 12+) · macOS Intel |
+| **You need** | An LLM provider of your own: Claude CLI, Antigravity CLI, Codex CLI, 9Router, or an API key for DeepSeek, Gemini, OpenRouter, Groq, Qwen, Kimi or Mistral |
+| **Images, video &amp; voice** | [G-Labs Studio](https://duckspace.net/en/g-labs-studio/) running (webhook) for images/video, version 5.0.7 or later recommended; [G-Labs Voiceover](https://duckspace.net/en/voiceover/) or [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/) for narration |
+| **Network** | Internet to sign in and receive the prompt set; the app must re-check your plan at least every 72 hours |
+| **Bundled** | FFmpeg - nothing extra to install |
+| **Languages** | 16 interface languages, including English and Vietnamese |
+| **Version** | [See the latest release on GitHub](https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest) · the app updates itself |
+| **Install note** | On Windows the installer is digitally signed by DUCKMARTIANS (if SmartScreen still appears for a new version, click *More info → Run anyway*); on macOS right-click → *Open* the first time. |
 
 ---
 
@@ -186,3 +176,59 @@ You can move the output folder in **Settings → Output folder**. Story content 
 **macOS says the app is damaged / can't be opened** - it isn't signed by Apple. Right-click → **Open** the first time, or run `xattr -dr com.apple.quarantine "/Applications/G-Labs Story Machine.app"`.
 
 **An update won't install** - download the latest build manually from [Releases](https://github.com/duckmartians/G-Labs-Story-Machine/releases/latest).
+
+---
+
+## FAQ
+
+**How do I get Story Machine?**<br>
+Buy a G-Labs Studio **Max** plan (in [G-Labs Studio](https://duckspace.net/en/g-labs-studio/) or the Auto Flow / Auto Vibes extensions), download the app and sign in with the same Google account. It is not sold separately and has no trial.
+
+**Does the app generate images, video and voice itself?**<br>
+No. Story Machine orchestrates: it writes and plans with the LLM you choose, sends image/video jobs to G-Labs Studio and narration to Voiceover or Voice Studio over webhooks (on your own computer by default). The limits of the service accounts you use in G-Labs Studio still apply.
+
+**Which LLM do I need?**<br>
+One of Claude CLI, Antigravity CLI, Codex CLI (signed in on your computer), 9Router, or an API key for DeepSeek, Gemini, OpenRouter, Groq, Qwen, Kimi or Mistral - set it up in Settings after signing in.
+
+**What if I already have a script or subtitles?**<br>
+Choose "Make a video from a script" and the app splits and voices it, or "Make a video from subtitles" so the `.srt` timings drive every scene. You can also translate or edit the script/subtitles with the LLM and switch between the original and the translation.
+
+**What if I don’t want video for every scene?**<br>
+Use **Render Slideshow** from the images with pan/zoom effects, or choose Fast mode to go straight from text to video. The render room mixes scenes that have video with scenes that only have a still.
+
+**Can I export to CapCut?**<br>
+Yes - **Export to CapCut** on the Render page builds a CapCut draft from your scenes so you can finish by hand.
+
+**What does the SEO page do?**<br>
+It suggests a title, description, tags and thumbnail ideas for publishing on YouTube.
+
+**Where does my data go?**<br>
+Projects, images, videos and renders are saved on your computer (in your Documents folder by default). Story content goes to the LLM provider you choose. The license server is only used to sign in, check your plan and deliver the prompt set - the app keeps those prompts in memory and never writes them to disk. See the [Privacy Policy](https://duckspace.net/privacy.html#en).
+
+**Do I need to install FFmpeg?**<br>
+No, FFmpeg is bundled in both the Windows and macOS builds.
+
+**Can I get a refund?**<br>
+Story Machine comes with the Max plan, so refunds apply to that plan: within the first 24 hours after payment. Details in the [Refund Policy](https://duckspace.net/refunds.html#en) and [Terms](https://duckspace.net/terms.html#en).
+
+---
+
+## Documentation
+
+- [Detailed guide](docs/GUIDE.md): every page, option and tip
+
+---
+
+## More tools
+
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Voiceover](https://duckspace.net/en/voiceover/)
+- [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/)
+- [Auto Flow](https://duckspace.net/en/auto-flow/)
+- [See every app](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>G-Labs Story Machine is independent software, not affiliated with, sponsored or endorsed by Anthropic, OpenAI, Google or ByteDance. Claude, Codex, Antigravity, YouTube and CapCut are trademarks of their respective owners. You are responsible for complying with each service’s terms.</sub>
